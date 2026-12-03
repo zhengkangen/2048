@@ -1,3 +1,13 @@
+# 2048 中文离线版
+
+在线玩：https://zhengkangen.github.io/2048/
+
+复制自 [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048)（MIT 许可），改动：界面翻译成中文；加入离线功能（manifest.webmanifest、sw.js、新的主屏幕图标），用 Safari 添加到主屏幕并打开过一次后，断网也能玩。
+
+以下是原项目的说明。
+
+---
+
 # 2048
 A small clone of [1024](https://play.google.com/store/apps/details?id=com.veewo.a1024), based on [Saming's 2048](http://saming.fr/p/2048/) (also a clone). 2048 was indirectly inspired by [Threes](https://asherv.com/threes/).
 
